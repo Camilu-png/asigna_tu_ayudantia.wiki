@@ -1,5 +1,5 @@
 # Sitemap
 
-# User FLows
+# User Flows
 
 # Wireframes
